@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Workshop Registration Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #F1F8F5;
+      max-width: 600px;
+      margin: auto;
+      padding: 20px;
+    }
+    h1 {
+      color: #1B4332;
+      text-align: center;
+    }
+    fieldset {
+      border: 2px solid #2D6A4F;
+      border-radius: 10px;
+      background-color: white;
+      margin-bottom: 15px;
+    }
+    legend {
+      color: #2D6A4F;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Cyber Security Workshop Registration</h1>
+
+  <form id="regform" action="#" method="post" target="_self" autocomplete="on">
+
+    <fieldset>
+      <legend>Personal Details</legend>
+
+      <p><label for="fname">Full Name:</label><br>
+      <input type="text" id="fname" name="fullname" placeholder="Enter your full name"
+             maxlength="40" size="30" required autofocus></p>
+
+      <p><label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" placeholder="student@example.com" required></p>
+
+      <p><label for="pwd">Password (use a dummy password):</label><br>
+      <input type="password" id="pwd" name="password" minlength="8" required></p>
+
+      <p><label for="phone">Mobile Number (11 digits):</label><br>
+      <input type="tel" id="phone" name="phone" pattern="[0-9]{11}" placeholder="03111234567"></p>
+
+      <p><label for="age">Age:</label><br>
+      <input type="number" id="age" name="age" min="17" max="40" value="19"></p>
+
+      <p><label for="dob">Date of Birth:</label><br>
+      <input type="date" id="dob" name="dob"></p>
+
+      <p>Gender:<br>
+      <input type="radio" id="male" name="gender" value="male">
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label></p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Study Details</legend>
+
+      <p><label for="inst">Institute (read-only):</label><br>
+      <input type="text" id="inst" name="institute" value="Air University" size="30" readonly></p>
+
+      <p><label for="sid">Seat Number (disabled):</label><br>
+      <input type="text" id="sid" name="studentid" value="Given at entry" disabled></p>
+
+      <p><label for="program">Program:</label><br>
+      <select id="program" name="program">
+        <option value="cys">Cyber Security</option>
+        <option value="se">Software Engineering</option>
+        <option value="ds">Data Science</option>
+      </select></p>
+
+      <p><label for="city">City:</label><br>
+      <input list="cities" id="city" name="city">
+      <datalist id="cities">
+        <option value="Abbottabad">
+        <option value="Islamabad">
+        <option value="Peshawar">
+        <option value="Mansehra">
+      </datalist></p>
+
+      <p>Interests:<br>
+      <input type="checkbox" id="web" name="interest" value="hacking">
+      <label for="web">Ethical Hacking</label><br>
+      <input type="checkbox" id="db" name="interest" value="forensics">
+      <label for="db">Digital Forensics</label><br>
+      <input type="checkbox" id="net" name="interest" value="network">
+      <label for="net">Network Security</label></p>
+
+      <p><label for="colour">Favourite Colour:</label>
+      <input type="color" id="colour" name="colour" value="#2D6A4F"></p>
+
+      <p><label for="skill">Cyber Security Knowledge (1 to 10):</label>
+      <input type="range" id="skill" name="skill" min="1" max="10"></p>
+
+      <p><label for="photo">Upload Photo:</label>
+      <input type="file" id="photo" name="photo" accept="image/*"></p>
+
+      <p><label for="msg">Why do you want to join?</label><br>
+      <textarea id="msg" name="comments" rows="4" cols="40"
+                placeholder="Write your answer here"></textarea></p>
+    </fieldset>
+
+    <p>
+      <input type="submit" value="Register" formenctype="multipart/form-data">
+      <input type="submit" value="Preview in New Tab" formaction="#"
+             formmethod="get" formtarget="_blank">
+      <input type="submit" value="Save Draft" formnovalidate>
+      <input type="reset" value="Clear Form">
+    </p>
+  </form>
+
+  <p><label for="ref">Invited by (outside the form):</label>
+  <input type="text" id="ref" name="referral" form="regform"></p>
+
+</body>
+</html>

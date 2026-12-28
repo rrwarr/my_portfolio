@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Styles and Classes</title>
+  <style>
+    .highlight {
+      background-color: #B7E4C7;
+      font-weight: bold;
+    }
+    .note {
+      color: #6A1B9A;
+      font-style: italic;
+    }
+    .box {
+      border: 2px solid #1B4332;
+      padding: 10px;
+      background-color: #E8F5E9;
+    }
+    .important {
+      color: red;
+      font-size: 24px;
+    }
+  </style>
+</head>
+<body style="background-color: #FAF7F0; font-family: Verdana, sans-serif;">
+
+  <h1 style="color: #4A148C; text-align: center;">My Cyber Security Page</h1>
+
+  <!-- Part A: Inline Styles -->
+  <h2 style="color: teal;">Part A: Inline Styles</h2>
+  <p style="color: #1565C0; font-size: 20px;">Cyber security is the practice of protecting computers, networks and data from digital attacks.</p>
+  <p style="background-color: #FFF3E0; border: 1px solid #333; padding: 8px;">A strong password should be long, unique and hard to guess. It can be a phrase made of several unrelated words.</p>
+  <p style="text-align: right; font-family: Georgia, serif;">Software updates fix security weaknesses, so install them on time.</p>
+
+  <!-- Part B: HTML Classes -->
+  <h2 style="color: teal;">Part B: HTML Classes</h2>
+  <p class="highlight">Never share your password or one-time code with anyone.</p>
+  <p class="note">Phishing messages try to trick you into clicking fake links.</p>
+  <p class="highlight note">Two-factor authentication adds a second layer of protection to your account.</p>
+  <p class="important">Important: Back up your files regularly.</p>
+
+  <div class="box">
+    <h3>Firewall</h3>
+    <p>A firewall monitors incoming and outgoing network traffic. It blocks connections that do not follow its security rules.</p>
+  </div>
+  <br>
+  <div class="box">
+    <h3>Antivirus</h3>
+    <p>An antivirus scans your system to detect and remove
+    <span class="highlight">harmful software</span> such as viruses and trojans.</p>
+  </div>
+
+  <!-- Part C: Text Formatting -->
+  <h2 style="color: teal;">Part C: Text Formatting</h2>
+  <p>This topic is <mark>very important</mark> for every internet user.</p>
+  <p>Password rule: <del>Use your date of birth.</del> <ins>Use a unique passphrase.</ins></p>
+  <p>Chemical formulas: H<sub>2</sub>O and CO<sub>2</sub>.</p>
+  <p>Mathematics: a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup>.</p>
+
+</body>
+</html>

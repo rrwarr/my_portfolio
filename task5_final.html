@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wildlife & Nature Explorer</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #eef5ea;
+      color: #25301f;
+      line-height: 1.6;
+    }
+
+    img, video, svg { max-width: 100%; }
+
+    header {
+      background: linear-gradient(135deg, #1f5c39, #3fa564);
+      color: #ffffff;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    header h1 { margin: 0 0 8px; font-size: 2.2rem; }
+    header p { margin: 0; font-size: 1.05rem; }
+
+    nav {
+      background: #17452b;
+      text-align: center;
+      padding: 10px;
+      position: sticky;
+      top: 0;
+    }
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+    }
+    nav a:hover { color: #f0c24b; }
+
+    main { max-width: 960px; margin: 0 auto; padding: 20px; }
+
+    section { margin-bottom: 36px; }
+
+    h2 {
+      color: #1f5c39;
+      border-left: 6px solid #f0c24b;
+      padding-left: 10px;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 2px solid #3fa564;
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+    }
+    .card h3 { margin-top: 0; color: #17452b; }
+
+    .row { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+
+    /* Table */
+    table { width: 100%; border-collapse: collapse; background: #ffffff; }
+    th, td { border: 1px solid #b9d7b0; padding: 10px; text-align: left; }
+    th { background: #1f5c39; color: #ffffff; }
+    tr:nth-child(even) { background: #f2f9ef; }
+
+    /* List */
+    ul.facts li { margin-bottom: 8px; }
+    ul.facts li::marker { color: #3fa564; }
+
+    /* Media */
+    audio { width: 100%; min-width: 280px; }
+    video { border-radius: 10px; background: #000; display: block; }
+    .card a { color: #1f5c39; font-size: 0.9rem; }
+
+    /* Form */
+    form label { display: block; margin: 12px 0 4px; font-weight: bold; }
+    form input[type="text"],
+    form input[type="email"],
+    form select,
+    form textarea {
+      width: 100%;
+      padding: 10px;
+      border: 2px solid #b9d7b0;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    form input:focus, form select:focus, form textarea:focus {
+      outline: none;
+      border-color: #3fa564;
+    }
+    form button {
+      margin-top: 16px;
+      background: #1f5c39;
+      color: #ffffff;
+      border: none;
+      padding: 12px 26px;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    form button:hover { background: #3fa564; }
+
+    footer {
+      background: #17452b;
+      color: #ffffff;
+      text-align: center;
+      padding: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Wildlife &amp; Nature Explorer</h1>
+    <p>Discover animals, habitats and the sounds of the natural world</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#animals">Animals</a>
+    <a href="#facts">Facts</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#media">Media</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+
+    <section id="about">
+      <h2>About This Page</h2>
+      <p>
+        Nature is home to millions of species, each adapted to its own habitat.
+        This page introduces a few well-known animals, shares quick facts about
+        them, and lets you watch and listen to wildlife media streamed live from
+        the internet.
+      </p>
+    </section>
+
+    <section id="animals">
+      <h2>Animal Guide</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Animal</th>
+            <th>Habitat</th>
+            <th>Diet</th>
+            <th>Lifespan</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Horse</td><td>Grasslands</td><td>Herbivore</td><td>25–30 years</td></tr>
+          <tr><td>Snow Leopard</td><td>Mountains</td><td>Carnivore</td><td>15–18 years</td></tr>
+          <tr><td>Rabbit</td><td>Meadows and forests</td><td>Herbivore</td><td>8–12 years</td></tr>
+          <tr><td>Bald Eagle</td><td>Lakes and rivers</td><td>Carnivore</td><td>20 years</td></tr>
+          <tr><td>Elephant</td><td>Savannah and forest</td><td>Herbivore</td><td>60–70 years</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="facts">
+      <h2>Quick Facts</h2>
+      <ul class="facts">
+        <li>Horses can sleep both lying down and standing up.</li>
+        <li>Snow leopards cannot roar, but they can purr.</li>
+        <li>A rabbit's teeth never stop growing.</li>
+        <li>Bald eagles build some of the largest nests of any bird.</li>
+        <li>Elephants can recognise themselves in a mirror.</li>
+      </ul>
+    </section>
+
+    <section id="gallery">
+      <h2>Gallery</h2>
+      <div class="row">
+
+        <div class="card">
+          <h3>Mountain Lake (SVG Graphic)</h3>
+          <svg width="360" height="230" viewBox="0 0 360 230" role="img"
+               aria-label="Mountains reflected in a lake with birds flying">
+            <defs>
+              <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#6ec6ff" />
+                <stop offset="1" stop-color="#e3f6ff" />
+              </linearGradient>
+              <linearGradient id="lakeGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#4aa3d8" />
+                <stop offset="1" stop-color="#1d6fa5" />
+              </linearGradient>
+            </defs>
+
+            <!-- sky -->
+            <rect width="360" height="230" fill="url(#skyGrad)" />
+
+            <!-- sun -->
+            <circle cx="300" cy="45" r="24" fill="#ffd54a" />
+
+            <!-- clouds -->
+            <ellipse cx="70" cy="45" rx="30" ry="12" fill="#ffffff" />
+            <ellipse cx="95" cy="38" rx="22" ry="10" fill="#ffffff" />
+            <ellipse cx="200" cy="30" rx="26" ry="10" fill="#ffffff" />
+
+            <!-- mountains -->
+            <polygon points="0,150 90,55 180,150" fill="#6b7f8c" />
+            <polygon points="90,55 72,82 90,76 108,84" fill="#ffffff" />
+            <polygon points="120,150 220,40 330,150" fill="#546a77" />
+            <polygon points="220,40 198,74 220,66 242,76" fill="#ffffff" />
+
+            <!-- forest strip -->
+            <rect x="0" y="140" width="360" height="14" fill="#2e7d4f" />
+
+            <!-- lake -->
+            <rect x="0" y="154" width="360" height="76" fill="url(#lakeGrad)" />
+            <line x1="40" y1="175" x2="110" y2="175" stroke="#ffffff" stroke-width="2" opacity="0.5" />
+            <line x1="180" y1="195" x2="270" y2="195" stroke="#ffffff" stroke-width="2" opacity="0.5" />
+            <line x1="80" y1="212" x2="150" y2="212" stroke="#ffffff" stroke-width="2" opacity="0.5" />
+
+            <!-- birds -->
+            <path d="M140 80 q8 -8 16 0 q8 -8 16 0" fill="none" stroke="#25301f" stroke-width="2" />
+            <path d="M250 100 q6 -6 12 0 q6 -6 12 0" fill="none" stroke="#25301f" stroke-width="2" />
+
+            <!-- pine tree -->
+            <polygon points="30,140 50,100 70,140" fill="#1f5c39" />
+            <polygon points="35,120 50,90 65,120" fill="#2e7d4f" />
+            <rect x="46" y="140" width="8" height="10" fill="#5a3a22" />
+
+            <text x="12" y="222" font-size="14" font-weight="bold" fill="#ffffff">Mountain Lake</text>
+          </svg>
+        </div>
+
+        <div class="card">
+          <h3>Photograph</h3>
+          <img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=360&q=70"
+               alt="A fox standing in a forest" width="300">
+        </div>
+
+      </div>
+    </section>
+
+    <section id="media">
+      <h2>Wildlife Media</h2>
+      <div class="row">
+
+        <div class="card">
+          <h3>Audio: Horse Sound</h3>
+          <audio controls preload="metadata">
+            <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+            <source src="https://www.w3schools.com/html/horse.ogg" type="audio/ogg">
+            Your browser does not support the audio element.
+          </audio>
+          <p><a href="https://www.w3schools.com/html/horse.mp3" target="_blank" rel="noopener">Open audio in a new tab</a></p>
+        </div>
+
+        <div class="card">
+          <h3>Video: Big Buck Bunny</h3>
+          <video width="420" controls preload="metadata">
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            <source src="https://www.w3schools.com/html/mov_bbb.ogg" type="video/ogg">
+            Your browser does not support the video element.
+          </video>
+          <p><a href="https://www.w3schools.com/html/mov_bbb.mp4" target="_blank" rel="noopener">Open video in a new tab</a></p>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Form</h2>
+      <div class="card">
+        <form action="#" method="post">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+          <label for="animal">Favourite animal</label>
+          <select id="animal" name="animal">
+            <option>Horse</option>
+            <option>Snow Leopard</option>
+            <option>Rabbit</option>
+            <option>Bald Eagle</option>
+            <option>Elephant</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message here"></textarea>
+
+          <button type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <small>Created in Lab 09 - Web Development</small>
+  </footer>
+
+</body>
+</html>
